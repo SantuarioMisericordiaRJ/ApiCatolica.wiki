@@ -14,9 +14,13 @@ dep - Depois da comunhão
 
 e - Evangelho (Pode ocasionalmente vir seguido de um número)
 
+i - Ano impar
+
 odd - Oração do dia
 
 ofe - Oração sobre as oferendas
+
+p - Ano par
 
 r - Responsório
 
