@@ -18,4 +18,6 @@ odd - Oração do dia
 
 ofe - Oração sobre as oferendas
 
+r - Responsório
+
 tc - Tempo comum
