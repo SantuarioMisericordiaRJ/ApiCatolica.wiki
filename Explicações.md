@@ -1,0 +1,1 @@
+1) O índice de especiais pode conter somente leituras diferentes do padrão, ou somente as antífonas e orações diferentes da semana, ou os dois;
