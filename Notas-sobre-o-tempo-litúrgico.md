@@ -1,0 +1,1 @@
+- O domingo do TC34 é o domingo de Cristo Rei;
