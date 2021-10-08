@@ -4,5 +4,9 @@
 - Não tem o sábado do ADV3;
 - Existe um período especial do dia 17/12 até 24/12;
 - ADV4 não tem os dias da semana;
+- As leituras do dia 24, tem para a manhã e para a noite (vigília);
+# Natal
+- As leituras do dia 25, tem para noite, manhã e dia;
+- Existe um período especial do dia 26/12 até 31/12
 # Tempo comum
 - O domingo do TC34 é o domingo de Cristo Rei;
