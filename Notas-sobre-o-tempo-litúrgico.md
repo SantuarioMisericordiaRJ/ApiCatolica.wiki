@@ -1,1 +1,3 @@
+- O Advento não tem as divisões do ano pare e impar;
+- No ADV1, a segunda feira tem uma exceção para o ano A;
 - O domingo do TC34 é o domingo de Cristo Rei;
