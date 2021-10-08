@@ -9,6 +9,7 @@ b | Ano B
 c | Ano C
 dep | Depois da comunhão
 e | Evangelho *
+epv | Epifania
 i | Ano impar
 ntl | Natal
 odd | Oração do dia
