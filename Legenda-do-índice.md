@@ -19,5 +19,6 @@ qrm | Quaresma
 r | Responsório
 rt | Responsório - Texto
 tc | Tempo comum
+sgf | Sagrada Família
 
 * No tempo da páscoa, tem vários Evangelhos, vindo então acompanhado de um número. (Ex.: e1, e2)
