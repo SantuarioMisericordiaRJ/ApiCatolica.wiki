@@ -9,5 +9,6 @@
 - As leituras do dia 25, tem para noite, manhã e dia;
 - Existe um período especial do dia 26/12 até 31/12;
 - O domingo entre o natal e 01/01 é o domingo da Sagrada Família. Na falta desse, dia 30/12;
+- O domingo após dia 01/01 é o da epifania;
 # Tempo comum
 - O domingo do TC34 é o domingo de Cristo Rei;
