@@ -1,2 +1,0 @@
-1) O índice de especiais pode conter somente leituras diferentes do padrão, ou somente as antífonas e orações diferentes da semana, ou os dois;
-2) No tempo do natal, existe o índice 0 que representa o natal.
