@@ -6,6 +6,7 @@ acl | Aclamação
 ant1 | Antífona de entrada
 ant2 | Antífona da comunhão
 b | Ano B
+bts | Batismo
 c | Ano C
 dep | Depois da comunhão
 e | Evangelho *
