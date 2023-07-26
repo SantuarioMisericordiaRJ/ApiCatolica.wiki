@@ -1,5 +1,5 @@
 # Advento
-- Não tem as divisões do ano pare e impar;
+- Não tem as divisões do ano par e impar;
 - No ADV1, a segunda feira tem uma exceção para o ano A;
 - Não tem o sábado do ADV3;
 - Existe um período especial do dia 17/12 até 24/12;
