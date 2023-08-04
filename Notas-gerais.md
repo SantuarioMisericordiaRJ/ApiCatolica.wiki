@@ -15,5 +15,6 @@
 - O domingo do TC1 é o domingo do batismo;
 - O domingo do TC34 é o domingo de Cristo Rei;
 - A segunda e terça feira do TC18 tem anos A, B e C;
+- A transfiguração do Senhor (Santos - 06/08) sobrepõe à leitura do dia mesmo quando cai em um domingo;
 # Responsórios
 - O responsório é um array onde a posição 0 é o refrão e os seguintes, as estrofes;
