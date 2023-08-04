@@ -9,7 +9,7 @@ b | Ano B
 bts | Batismo
 c | Ano C
 dep | Depois da comunhão
-e | Evangelho *
+e | Evangelho
 epv | Epifania
 i | Ano impar
 ntl | Natal
@@ -21,3 +21,5 @@ r | Responsório
 rt | Responsório - Texto
 tc | Tempo comum
 sgf | Sagrada Família
+
+Existem excessões ou adições, listadas nas [[notas gerais]]
