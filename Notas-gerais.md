@@ -18,3 +18,20 @@
 - A transfiguração do Senhor (Santos - 06/08) sobrepõe à leitura do dia mesmo quando cai em um domingo;
 # Responsórios
 - O responsório é um array onde a posição 0 é o refrão e os seguintes, as estrofes;
+# Orações
+- As vezes os santos tem orações e/ou atífonas do formulário comum:
+
+Sigla | Nome
+---|---
+CP1 | Comum dos pastores - Para papas ou bispos
+CP2 | Comum dos pastores - Para papas ou bispos
+CP3 | Comum dos pastores - Para bispos
+CP4 | Comum dos pastores - Para bispos
+CP5 | Comum dos pastores - Para pastores
+CP6 | Comum dos pastores - Para pastores
+CP7 | Comum dos pastores - Para pastores
+CP8 | Comum dos pastores - Para fundadores de Igrejas
+CP9 | Comum dos pastores - Para fundadores de Igrejas
+CP10 | Comum dos pastores - Para missionários
+CP11 | Comum dos pastores - Para missionários
+CP12 | Comum dos pastores - Para missionários
