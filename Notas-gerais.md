@@ -14,6 +14,6 @@
 # Tempo comum
 - O domingo do TC1 é o domingo do batismo;
 - O domingo do TC34 é o domingo de Cristo Rei;
-- A segunda feira do TC18 tem anos A, B e C;
+- A segunda e terça feira do TC18 tem anos A, B e C;
 # Responsórios
 - O responsório é um array onde a posição 0 é o refrão e os seguintes, as estrofes;
